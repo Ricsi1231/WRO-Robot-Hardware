@@ -77,6 +77,17 @@
 		)
 		(uuid "524c500e-48b2-4d74-9c30-5c34bf6c2558")
 	)
+	(hierarchical_label "GPIO20"
+		(shape input)
+		(at 213.36 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0470049d-acb3-4eeb-bec1-8ed55e86a20e")
+	)
 	(hierarchical_label "GPIO13"
 		(shape output)
 		(at 227.33 96.52 0)
@@ -142,6 +153,17 @@
 			(justify left)
 		)
 		(uuid "46a0d7f5-f5c8-45f5-abf9-f64c1ddefc39")
+	)
+	(hierarchical_label "GPIO21"
+		(shape output)
+		(at 213.36 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66e7970c-9b86-4375-b71d-878aa6fcfa68")
 	)
 	(hierarchical_label "GPIO23"
 		(shape input)

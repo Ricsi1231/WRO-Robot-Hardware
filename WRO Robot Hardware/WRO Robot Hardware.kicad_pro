@@ -674,7 +674,7 @@
         "uuid": "0650c7a8-acba-429c-9f8e-eec0baf0bc1c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR17-18",
     "variants": []
   },
   "sheets": [
@@ -713,6 +713,10 @@
     [
       "5a522668-dbea-4109-810e-de25b3d65ba9",
       "IR Sensor 2"
+    ],
+    [
+      "0019cedd-3a13-4d1e-b586-6a2bb7f87e58",
+      "HC-SR5"
     ],
     [
       "4d668550-960e-4fe6-8191-9709cbaee7f1",
