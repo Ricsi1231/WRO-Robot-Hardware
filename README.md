@@ -63,8 +63,6 @@ This separates propulsion and steering control, which keeps the movement system 
 
 The full wiring connects the battery pack to the DC-DC converter, the converter to the Raspberry Pi 3, the sensors to the Raspberry Pi GPIO pins, the CSI camera to the Raspberry Pi camera connector, and the motors to the L298N motor driver.
 
-Add the final wiring photo here when the robot assembly is complete:
-
 `WRO Robot Hardware/Pictures/finished-wiring.jpg`
 
 ## Schematic
